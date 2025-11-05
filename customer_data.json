@@ -1090,5 +1090,1097 @@
     "customer_tenure_week": 10,
     "elapsed_week": 13,
     "amount": 65
+  },
+  {
+    "customer_id": "C001",
+    "segment_code": "Premium",
+    "customer_tenure_week": 1,
+    "elapsed_week": 1,
+    "amount": 249
+  },
+  {
+    "customer_id": "C001",
+    "segment_code": "Premium",
+    "customer_tenure_week": 1,
+    "elapsed_week": 5,
+    "amount": 284
+  },
+  {
+    "customer_id": "C001",
+    "segment_code": "Premium",
+    "customer_tenure_week": 1,
+    "elapsed_week": 1,
+    "amount": 259
+  },
+  {
+    "customer_id": "C001",
+    "segment_code": "Premium",
+    "customer_tenure_week": 1,
+    "elapsed_week": 9,
+    "amount": 127
+  },
+  {
+    "customer_id": "C001",
+    "segment_code": "Premium",
+    "customer_tenure_week": 1,
+    "elapsed_week": 10,
+    "amount": 158
+  },
+  {
+    "customer_id": "C001",
+    "segment_code": "Premium",
+    "customer_tenure_week": 1,
+    "elapsed_week": 4,
+    "amount": 139
+  },
+  {
+    "customer_id": "C001",
+    "segment_code": "Premium",
+    "customer_tenure_week": 1,
+    "elapsed_week": 2,
+    "amount": 257
+  },
+  {
+    "customer_id": "C001",
+    "segment_code": "Premium",
+    "customer_tenure_week": 1,
+    "elapsed_week": 10,
+    "amount": 126
+  },
+  {
+    "customer_id": "C001",
+    "segment_code": "Premium",
+    "customer_tenure_week": 1,
+    "elapsed_week": 1,
+    "amount": 126
+  },
+  {
+    "customer_id": "C001",
+    "segment_code": "Premium",
+    "customer_tenure_week": 1,
+    "elapsed_week": 8,
+    "amount": 114
+  },
+  {
+    "customer_id": "C001",
+    "segment_code": "Premium",
+    "customer_tenure_week": 1,
+    "elapsed_week": 7,
+    "amount": 111
+  },
+  {
+    "customer_id": "C001",
+    "segment_code": "Premium",
+    "customer_tenure_week": 1,
+    "elapsed_week": 4,
+    "amount": 206
+  },
+  {
+    "customer_id": "C001",
+    "segment_code": "Premium",
+    "customer_tenure_week": 1,
+    "elapsed_week": 9,
+    "amount": 122
+  },
+  {
+    "customer_id": "C002",
+    "segment_code": "Premium",
+    "customer_tenure_week": 3,
+    "elapsed_week": 5,
+    "amount": 249
+  },
+  {
+    "customer_id": "C002",
+    "segment_code": "Premium",
+    "customer_tenure_week": 3,
+    "elapsed_week": 4,
+    "amount": 246
+  },
+  {
+    "customer_id": "C002",
+    "segment_code": "Premium",
+    "customer_tenure_week": 3,
+    "elapsed_week": 10,
+    "amount": 277
+  },
+  {
+    "customer_id": "C002",
+    "segment_code": "Premium",
+    "customer_tenure_week": 3,
+    "elapsed_week": 2,
+    "amount": 203
+  },
+  {
+    "customer_id": "C002",
+    "segment_code": "Premium",
+    "customer_tenure_week": 3,
+    "elapsed_week": 3,
+    "amount": 270
+  },
+  {
+    "customer_id": "C002",
+    "segment_code": "Premium",
+    "customer_tenure_week": 3,
+    "elapsed_week": 9,
+    "amount": 189
+  },
+  {
+    "customer_id": "C002",
+    "segment_code": "Premium",
+    "customer_tenure_week": 3,
+    "elapsed_week": 9,
+    "amount": 132
+  },
+  {
+    "customer_id": "C002",
+    "segment_code": "Premium",
+    "customer_tenure_week": 3,
+    "elapsed_week": 11,
+    "amount": 188
+  },
+  {
+    "customer_id": "C002",
+    "segment_code": "Premium",
+    "customer_tenure_week": 3,
+    "elapsed_week": 4,
+    "amount": 294
+  },
+  {
+    "customer_id": "C002",
+    "segment_code": "Premium",
+    "customer_tenure_week": 3,
+    "elapsed_week": 5,
+    "amount": 197
+  },
+  {
+    "customer_id": "C002",
+    "segment_code": "Premium",
+    "customer_tenure_week": 3,
+    "elapsed_week": 13,
+    "amount": 150
+  },
+  {
+    "customer_id": "C002",
+    "segment_code": "Premium",
+    "customer_tenure_week": 3,
+    "elapsed_week": 5,
+    "amount": 152
+  },
+  {
+    "customer_id": "C002",
+    "segment_code": "Premium",
+    "customer_tenure_week": 3,
+    "elapsed_week": 4,
+    "amount": 208
+  },
+  {
+    "customer_id": "C003",
+    "segment_code": "Premium",
+    "customer_tenure_week": 6,
+    "elapsed_week": 2,
+    "amount": 230
+  },
+  {
+    "customer_id": "C003",
+    "segment_code": "Premium",
+    "customer_tenure_week": 6,
+    "elapsed_week": 12,
+    "amount": 167
+  },
+  {
+    "customer_id": "C003",
+    "segment_code": "Premium",
+    "customer_tenure_week": 6,
+    "elapsed_week": 8,
+    "amount": 112
+  },
+  {
+    "customer_id": "C003",
+    "segment_code": "Premium",
+    "customer_tenure_week": 6,
+    "elapsed_week": 3,
+    "amount": 190
+  },
+  {
+    "customer_id": "C003",
+    "segment_code": "Premium",
+    "customer_tenure_week": 6,
+    "elapsed_week": 10,
+    "amount": 268
+  },
+  {
+    "customer_id": "C003",
+    "segment_code": "Premium",
+    "customer_tenure_week": 6,
+    "elapsed_week": 1,
+    "amount": 215
+  },
+  {
+    "customer_id": "C003",
+    "segment_code": "Premium",
+    "customer_tenure_week": 6,
+    "elapsed_week": 10,
+    "amount": 171
+  },
+  {
+    "customer_id": "C003",
+    "segment_code": "Premium",
+    "customer_tenure_week": 6,
+    "elapsed_week": 8,
+    "amount": 209
+  },
+  {
+    "customer_id": "C003",
+    "segment_code": "Premium",
+    "customer_tenure_week": 6,
+    "elapsed_week": 11,
+    "amount": 279
+  },
+  {
+    "customer_id": "C003",
+    "segment_code": "Premium",
+    "customer_tenure_week": 6,
+    "elapsed_week": 6,
+    "amount": 198
+  },
+  {
+    "customer_id": "C003",
+    "segment_code": "Premium",
+    "customer_tenure_week": 6,
+    "elapsed_week": 10,
+    "amount": 134
+  },
+  {
+    "customer_id": "C003",
+    "segment_code": "Premium",
+    "customer_tenure_week": 6,
+    "elapsed_week": 8,
+    "amount": 209
+  },
+  {
+    "customer_id": "C003",
+    "segment_code": "Premium",
+    "customer_tenure_week": 6,
+    "elapsed_week": 4,
+    "amount": 292
+  },
+  {
+    "customer_id": "C004",
+    "segment_code": "Premium",
+    "customer_tenure_week": 10,
+    "elapsed_week": 4,
+    "amount": 163
+  },
+  {
+    "customer_id": "C004",
+    "segment_code": "Premium",
+    "customer_tenure_week": 10,
+    "elapsed_week": 6,
+    "amount": 264
+  },
+  {
+    "customer_id": "C004",
+    "segment_code": "Premium",
+    "customer_tenure_week": 10,
+    "elapsed_week": 2,
+    "amount": 161
+  },
+  {
+    "customer_id": "C004",
+    "segment_code": "Premium",
+    "customer_tenure_week": 10,
+    "elapsed_week": 13,
+    "amount": 137
+  },
+  {
+    "customer_id": "C004",
+    "segment_code": "Premium",
+    "customer_tenure_week": 10,
+    "elapsed_week": 12,
+    "amount": 110
+  },
+  {
+    "customer_id": "C004",
+    "segment_code": "Premium",
+    "customer_tenure_week": 10,
+    "elapsed_week": 5,
+    "amount": 149
+  },
+  {
+    "customer_id": "C004",
+    "segment_code": "Premium",
+    "customer_tenure_week": 10,
+    "elapsed_week": 4,
+    "amount": 170
+  },
+  {
+    "customer_id": "C004",
+    "segment_code": "Premium",
+    "customer_tenure_week": 10,
+    "elapsed_week": 2,
+    "amount": 132
+  },
+  {
+    "customer_id": "C004",
+    "segment_code": "Premium",
+    "customer_tenure_week": 10,
+    "elapsed_week": 8,
+    "amount": 161
+  },
+  {
+    "customer_id": "C004",
+    "segment_code": "Premium",
+    "customer_tenure_week": 10,
+    "elapsed_week": 2,
+    "amount": 104
+  },
+  {
+    "customer_id": "C004",
+    "segment_code": "Premium",
+    "customer_tenure_week": 10,
+    "elapsed_week": 3,
+    "amount": 299
+  },
+  {
+    "customer_id": "C004",
+    "segment_code": "Premium",
+    "customer_tenure_week": 10,
+    "elapsed_week": 8,
+    "amount": 261
+  },
+  {
+    "customer_id": "C004",
+    "segment_code": "Premium",
+    "customer_tenure_week": 10,
+    "elapsed_week": 7,
+    "amount": 117
+  },
+  {
+    "customer_id": "C005",
+    "segment_code": "Standard",
+    "customer_tenure_week": 1,
+    "elapsed_week": 1,
+    "amount": 274
+  },
+  {
+    "customer_id": "C005",
+    "segment_code": "Standard",
+    "customer_tenure_week": 1,
+    "elapsed_week": 5,
+    "amount": 211
+  },
+  {
+    "customer_id": "C005",
+    "segment_code": "Standard",
+    "customer_tenure_week": 1,
+    "elapsed_week": 10,
+    "amount": 184
+  },
+  {
+    "customer_id": "C005",
+    "segment_code": "Standard",
+    "customer_tenure_week": 1,
+    "elapsed_week": 2,
+    "amount": 114
+  },
+  {
+    "customer_id": "C005",
+    "segment_code": "Standard",
+    "customer_tenure_week": 1,
+    "elapsed_week": 6,
+    "amount": 212
+  },
+  {
+    "customer_id": "C005",
+    "segment_code": "Standard",
+    "customer_tenure_week": 1,
+    "elapsed_week": 6,
+    "amount": 114
+  },
+  {
+    "customer_id": "C005",
+    "segment_code": "Standard",
+    "customer_tenure_week": 1,
+    "elapsed_week": 2,
+    "amount": 142
+  },
+  {
+    "customer_id": "C005",
+    "segment_code": "Standard",
+    "customer_tenure_week": 1,
+    "elapsed_week": 4,
+    "amount": 210
+  },
+  {
+    "customer_id": "C005",
+    "segment_code": "Standard",
+    "customer_tenure_week": 1,
+    "elapsed_week": 3,
+    "amount": 196
+  },
+  {
+    "customer_id": "C005",
+    "segment_code": "Standard",
+    "customer_tenure_week": 1,
+    "elapsed_week": 6,
+    "amount": 132
+  },
+  {
+    "customer_id": "C005",
+    "segment_code": "Standard",
+    "customer_tenure_week": 1,
+    "elapsed_week": 5,
+    "amount": 130
+  },
+  {
+    "customer_id": "C005",
+    "segment_code": "Standard",
+    "customer_tenure_week": 1,
+    "elapsed_week": 2,
+    "amount": 200
+  },
+  {
+    "customer_id": "C005",
+    "segment_code": "Standard",
+    "customer_tenure_week": 1,
+    "elapsed_week": 7,
+    "amount": 288
+  },
+  {
+    "customer_id": "C006",
+    "segment_code": "Standard",
+    "customer_tenure_week": 4,
+    "elapsed_week": 6,
+    "amount": 167
+  },
+  {
+    "customer_id": "C006",
+    "segment_code": "Standard",
+    "customer_tenure_week": 4,
+    "elapsed_week": 10,
+    "amount": 138
+  },
+  {
+    "customer_id": "C006",
+    "segment_code": "Standard",
+    "customer_tenure_week": 4,
+    "elapsed_week": 10,
+    "amount": 154
+  },
+  {
+    "customer_id": "C006",
+    "segment_code": "Standard",
+    "customer_tenure_week": 4,
+    "elapsed_week": 8,
+    "amount": 206
+  },
+  {
+    "customer_id": "C006",
+    "segment_code": "Standard",
+    "customer_tenure_week": 4,
+    "elapsed_week": 5,
+    "amount": 104
+  },
+  {
+    "customer_id": "C006",
+    "segment_code": "Standard",
+    "customer_tenure_week": 4,
+    "elapsed_week": 1,
+    "amount": 260
+  },
+  {
+    "customer_id": "C006",
+    "segment_code": "Standard",
+    "customer_tenure_week": 4,
+    "elapsed_week": 1,
+    "amount": 122
+  },
+  {
+    "customer_id": "C006",
+    "segment_code": "Standard",
+    "customer_tenure_week": 4,
+    "elapsed_week": 7,
+    "amount": 208
+  },
+  {
+    "customer_id": "C006",
+    "segment_code": "Standard",
+    "customer_tenure_week": 4,
+    "elapsed_week": 4,
+    "amount": 214
+  },
+  {
+    "customer_id": "C006",
+    "segment_code": "Standard",
+    "customer_tenure_week": 4,
+    "elapsed_week": 13,
+    "amount": 224
+  },
+  {
+    "customer_id": "C006",
+    "segment_code": "Standard",
+    "customer_tenure_week": 4,
+    "elapsed_week": 10,
+    "amount": 243
+  },
+  {
+    "customer_id": "C006",
+    "segment_code": "Standard",
+    "customer_tenure_week": 4,
+    "elapsed_week": 9,
+    "amount": 125
+  },
+  {
+    "customer_id": "C006",
+    "segment_code": "Standard",
+    "customer_tenure_week": 4,
+    "elapsed_week": 13,
+    "amount": 162
+  },
+  {
+    "customer_id": "C007",
+    "segment_code": "Standard",
+    "customer_tenure_week": 7,
+    "elapsed_week": 12,
+    "amount": 289
+  },
+  {
+    "customer_id": "C007",
+    "segment_code": "Standard",
+    "customer_tenure_week": 7,
+    "elapsed_week": 4,
+    "amount": 200
+  },
+  {
+    "customer_id": "C007",
+    "segment_code": "Standard",
+    "customer_tenure_week": 7,
+    "elapsed_week": 9,
+    "amount": 127
+  },
+  {
+    "customer_id": "C007",
+    "segment_code": "Standard",
+    "customer_tenure_week": 7,
+    "elapsed_week": 11,
+    "amount": 274
+  },
+  {
+    "customer_id": "C007",
+    "segment_code": "Standard",
+    "customer_tenure_week": 7,
+    "elapsed_week": 3,
+    "amount": 141
+  },
+  {
+    "customer_id": "C007",
+    "segment_code": "Standard",
+    "customer_tenure_week": 7,
+    "elapsed_week": 13,
+    "amount": 285
+  },
+  {
+    "customer_id": "C007",
+    "segment_code": "Standard",
+    "customer_tenure_week": 7,
+    "elapsed_week": 5,
+    "amount": 277
+  },
+  {
+    "customer_id": "C007",
+    "segment_code": "Standard",
+    "customer_tenure_week": 7,
+    "elapsed_week": 12,
+    "amount": 127
+  },
+  {
+    "customer_id": "C007",
+    "segment_code": "Standard",
+    "customer_tenure_week": 7,
+    "elapsed_week": 8,
+    "amount": 257
+  },
+  {
+    "customer_id": "C007",
+    "segment_code": "Standard",
+    "customer_tenure_week": 7,
+    "elapsed_week": 5,
+    "amount": 191
+  },
+  {
+    "customer_id": "C007",
+    "segment_code": "Standard",
+    "customer_tenure_week": 7,
+    "elapsed_week": 12,
+    "amount": 127
+  },
+  {
+    "customer_id": "C007",
+    "segment_code": "Standard",
+    "customer_tenure_week": 7,
+    "elapsed_week": 6,
+    "amount": 277
+  },
+  {
+    "customer_id": "C007",
+    "segment_code": "Standard",
+    "customer_tenure_week": 7,
+    "elapsed_week": 2,
+    "amount": 167
+  },
+  {
+    "customer_id": "C008",
+    "segment_code": "Standard",
+    "customer_tenure_week": 9,
+    "elapsed_week": 2,
+    "amount": 164
+  },
+  {
+    "customer_id": "C008",
+    "segment_code": "Standard",
+    "customer_tenure_week": 9,
+    "elapsed_week": 8,
+    "amount": 181
+  },
+  {
+    "customer_id": "C008",
+    "segment_code": "Standard",
+    "customer_tenure_week": 9,
+    "elapsed_week": 1,
+    "amount": 196
+  },
+  {
+    "customer_id": "C008",
+    "segment_code": "Standard",
+    "customer_tenure_week": 9,
+    "elapsed_week": 2,
+    "amount": 174
+  },
+  {
+    "customer_id": "C008",
+    "segment_code": "Standard",
+    "customer_tenure_week": 9,
+    "elapsed_week": 5,
+    "amount": 193
+  },
+  {
+    "customer_id": "C008",
+    "segment_code": "Standard",
+    "customer_tenure_week": 9,
+    "elapsed_week": 8,
+    "amount": 110
+  },
+  {
+    "customer_id": "C008",
+    "segment_code": "Standard",
+    "customer_tenure_week": 9,
+    "elapsed_week": 7,
+    "amount": 137
+  },
+  {
+    "customer_id": "C008",
+    "segment_code": "Standard",
+    "customer_tenure_week": 9,
+    "elapsed_week": 8,
+    "amount": 297
+  },
+  {
+    "customer_id": "C008",
+    "segment_code": "Standard",
+    "customer_tenure_week": 9,
+    "elapsed_week": 5,
+    "amount": 166
+  },
+  {
+    "customer_id": "C008",
+    "segment_code": "Standard",
+    "customer_tenure_week": 9,
+    "elapsed_week": 4,
+    "amount": 134
+  },
+  {
+    "customer_id": "C008",
+    "segment_code": "Standard",
+    "customer_tenure_week": 9,
+    "elapsed_week": 9,
+    "amount": 198
+  },
+  {
+    "customer_id": "C008",
+    "segment_code": "Standard",
+    "customer_tenure_week": 9,
+    "elapsed_week": 4,
+    "amount": 104
+  },
+  {
+    "customer_id": "C008",
+    "segment_code": "Standard",
+    "customer_tenure_week": 9,
+    "elapsed_week": 7,
+    "amount": 168
+  },
+  {
+    "customer_id": "C009",
+    "segment_code": "Basic",
+    "customer_tenure_week": 2,
+    "elapsed_week": 10,
+    "amount": 106
+  },
+  {
+    "customer_id": "C009",
+    "segment_code": "Basic",
+    "customer_tenure_week": 2,
+    "elapsed_week": 2,
+    "amount": 273
+  },
+  {
+    "customer_id": "C009",
+    "segment_code": "Basic",
+    "customer_tenure_week": 2,
+    "elapsed_week": 11,
+    "amount": 246
+  },
+  {
+    "customer_id": "C009",
+    "segment_code": "Basic",
+    "customer_tenure_week": 2,
+    "elapsed_week": 13,
+    "amount": 163
+  },
+  {
+    "customer_id": "C009",
+    "segment_code": "Basic",
+    "customer_tenure_week": 2,
+    "elapsed_week": 5,
+    "amount": 177
+  },
+  {
+    "customer_id": "C009",
+    "segment_code": "Basic",
+    "customer_tenure_week": 2,
+    "elapsed_week": 6,
+    "amount": 166
+  },
+  {
+    "customer_id": "C009",
+    "segment_code": "Basic",
+    "customer_tenure_week": 2,
+    "elapsed_week": 3,
+    "amount": 118
+  },
+  {
+    "customer_id": "C009",
+    "segment_code": "Basic",
+    "customer_tenure_week": 2,
+    "elapsed_week": 6,
+    "amount": 251
+  },
+  {
+    "customer_id": "C009",
+    "segment_code": "Basic",
+    "customer_tenure_week": 2,
+    "elapsed_week": 12,
+    "amount": 221
+  },
+  {
+    "customer_id": "C009",
+    "segment_code": "Basic",
+    "customer_tenure_week": 2,
+    "elapsed_week": 13,
+    "amount": 129
+  },
+  {
+    "customer_id": "C009",
+    "segment_code": "Basic",
+    "customer_tenure_week": 2,
+    "elapsed_week": 1,
+    "amount": 107
+  },
+  {
+    "customer_id": "C009",
+    "segment_code": "Basic",
+    "customer_tenure_week": 2,
+    "elapsed_week": 12,
+    "amount": 197
+  },
+  {
+    "customer_id": "C009",
+    "segment_code": "Basic",
+    "customer_tenure_week": 2,
+    "elapsed_week": 9,
+    "amount": 189
+  },
+  {
+    "customer_id": "C010",
+    "segment_code": "Basic",
+    "customer_tenure_week": 5,
+    "elapsed_week": 9,
+    "amount": 112
+  },
+  {
+    "customer_id": "C010",
+    "segment_code": "Basic",
+    "customer_tenure_week": 5,
+    "elapsed_week": 5,
+    "amount": 166
+  },
+  {
+    "customer_id": "C010",
+    "segment_code": "Basic",
+    "customer_tenure_week": 5,
+    "elapsed_week": 11,
+    "amount": 276
+  },
+  {
+    "customer_id": "C010",
+    "segment_code": "Basic",
+    "customer_tenure_week": 5,
+    "elapsed_week": 9,
+    "amount": 286
+  },
+  {
+    "customer_id": "C010",
+    "segment_code": "Basic",
+    "customer_tenure_week": 5,
+    "elapsed_week": 10,
+    "amount": 178
+  },
+  {
+    "customer_id": "C010",
+    "segment_code": "Basic",
+    "customer_tenure_week": 5,
+    "elapsed_week": 8,
+    "amount": 132
+  },
+  {
+    "customer_id": "C010",
+    "segment_code": "Basic",
+    "customer_tenure_week": 5,
+    "elapsed_week": 13,
+    "amount": 164
+  },
+  {
+    "customer_id": "C010",
+    "segment_code": "Basic",
+    "customer_tenure_week": 5,
+    "elapsed_week": 7,
+    "amount": 161
+  },
+  {
+    "customer_id": "C010",
+    "segment_code": "Basic",
+    "customer_tenure_week": 5,
+    "elapsed_week": 6,
+    "amount": 122
+  },
+  {
+    "customer_id": "C010",
+    "segment_code": "Basic",
+    "customer_tenure_week": 5,
+    "elapsed_week": 1,
+    "amount": 296
+  },
+  {
+    "customer_id": "C010",
+    "segment_code": "Basic",
+    "customer_tenure_week": 5,
+    "elapsed_week": 13,
+    "amount": 199
+  },
+  {
+    "customer_id": "C010",
+    "segment_code": "Basic",
+    "customer_tenure_week": 5,
+    "elapsed_week": 5,
+    "amount": 119
+  },
+  {
+    "customer_id": "C010",
+    "segment_code": "Basic",
+    "customer_tenure_week": 5,
+    "elapsed_week": 9,
+    "amount": 142
+  },
+  {
+    "customer_id": "C011",
+    "segment_code": "Basic",
+    "customer_tenure_week": 8,
+    "elapsed_week": 7,
+    "amount": 286
+  },
+  {
+    "customer_id": "C011",
+    "segment_code": "Basic",
+    "customer_tenure_week": 8,
+    "elapsed_week": 10,
+    "amount": 159
+  },
+  {
+    "customer_id": "C011",
+    "segment_code": "Basic",
+    "customer_tenure_week": 8,
+    "elapsed_week": 11,
+    "amount": 231
+  },
+  {
+    "customer_id": "C011",
+    "segment_code": "Basic",
+    "customer_tenure_week": 8,
+    "elapsed_week": 10,
+    "amount": 280
+  },
+  {
+    "customer_id": "C011",
+    "segment_code": "Basic",
+    "customer_tenure_week": 8,
+    "elapsed_week": 10,
+    "amount": 298
+  },
+  {
+    "customer_id": "C011",
+    "segment_code": "Basic",
+    "customer_tenure_week": 8,
+    "elapsed_week": 8,
+    "amount": 186
+  },
+  {
+    "customer_id": "C011",
+    "segment_code": "Basic",
+    "customer_tenure_week": 8,
+    "elapsed_week": 1,
+    "amount": 179
+  },
+  {
+    "customer_id": "C011",
+    "segment_code": "Basic",
+    "customer_tenure_week": 8,
+    "elapsed_week": 11,
+    "amount": 128
+  },
+  {
+    "customer_id": "C011",
+    "segment_code": "Basic",
+    "customer_tenure_week": 8,
+    "elapsed_week": 9,
+    "amount": 156
+  },
+  {
+    "customer_id": "C011",
+    "segment_code": "Basic",
+    "customer_tenure_week": 8,
+    "elapsed_week": 13,
+    "amount": 213
+  },
+  {
+    "customer_id": "C011",
+    "segment_code": "Basic",
+    "customer_tenure_week": 8,
+    "elapsed_week": 9,
+    "amount": 287
+  },
+  {
+    "customer_id": "C011",
+    "segment_code": "Basic",
+    "customer_tenure_week": 8,
+    "elapsed_week": 3,
+    "amount": 172
+  },
+  {
+    "customer_id": "C011",
+    "segment_code": "Basic",
+    "customer_tenure_week": 8,
+    "elapsed_week": 1,
+    "amount": 268
+  },
+  {
+    "customer_id": "C012",
+    "segment_code": "Basic",
+    "customer_tenure_week": 10,
+    "elapsed_week": 6,
+    "amount": 244
+  },
+  {
+    "customer_id": "C012",
+    "segment_code": "Basic",
+    "customer_tenure_week": 10,
+    "elapsed_week": 8,
+    "amount": 250
+  },
+  {
+    "customer_id": "C012",
+    "segment_code": "Basic",
+    "customer_tenure_week": 10,
+    "elapsed_week": 11,
+    "amount": 285
+  },
+  {
+    "customer_id": "C012",
+    "segment_code": "Basic",
+    "customer_tenure_week": 10,
+    "elapsed_week": 5,
+    "amount": 100
+  },
+  {
+    "customer_id": "C012",
+    "segment_code": "Basic",
+    "customer_tenure_week": 10,
+    "elapsed_week": 1,
+    "amount": 132
+  },
+  {
+    "customer_id": "C012",
+    "segment_code": "Basic",
+    "customer_tenure_week": 10,
+    "elapsed_week": 6,
+    "amount": 180
+  },
+  {
+    "customer_id": "C012",
+    "segment_code": "Basic",
+    "customer_tenure_week": 10,
+    "elapsed_week": 1,
+    "amount": 235
+  },
+  {
+    "customer_id": "C012",
+    "segment_code": "Basic",
+    "customer_tenure_week": 10,
+    "elapsed_week": 2,
+    "amount": 196
+  },
+  {
+    "customer_id": "C012",
+    "segment_code": "Basic",
+    "customer_tenure_week": 10,
+    "elapsed_week": 2,
+    "amount": 207
+  },
+  {
+    "customer_id": "C012",
+    "segment_code": "Basic",
+    "customer_tenure_week": 10,
+    "elapsed_week": 6,
+    "amount": 163
+  },
+  {
+    "customer_id": "C012",
+    "segment_code": "Basic",
+    "customer_tenure_week": 10,
+    "elapsed_week": 6,
+    "amount": 263
+  },
+  {
+    "customer_id": "C012",
+    "segment_code": "Basic",
+    "customer_tenure_week": 10,
+    "elapsed_week": 6,
+    "amount": 158
+  },
+  {
+    "customer_id": "C012",
+    "segment_code": "Basic",
+    "customer_tenure_week": 10,
+    "elapsed_week": 6,
+    "amount": 182
   }
 ]
