@@ -166,6 +166,7 @@ REQUIRED_KEYS=(
   "APP_OWNER_NAME"
   "ORG_NAME"
   "STORAGE_ACCOUNT"
+  "GROUP_ID"
   "IN_CONTAINER"
   "VAULT_NAME"
   "IDENTITY_NAME"
@@ -175,6 +176,7 @@ REQUIRED_KEYS=(
   "PROVISIONER_RESOURCE_GROUP"
   "PROVISIONER_IDENTITY_NAME"
   "APP_REPO"
+  "ADMIN_OBJ"
 )
 
 # Load Azure credentials for the secrets (not for auth, but for storage as secrets)

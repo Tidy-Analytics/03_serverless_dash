@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  heatmap-app:
+    build:
+      context: ./shiny-app
+      dockerfile: Dockerfile
+    ports:
+      - "3838:3838"
+    environment:
+      - CLIENT_NAME=demo
+      - ORG_NAME=Demo Organization
+      - STORAGE_ACCOUNT=
+      - IN_CONTAINER=
+      - SAS_TOKEN=
+    volumes:
+      # Mount customer data for local development
+      - ./customer_data.json:/app/customer_data.json:ro
+      # Mount app files for development (optional)
+      - ./shiny-app/app.R:/app/app.R:ro
+      - ./shiny-app/data_utils.R:/app/data_utils.R:ro
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3838/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    restart: unless-stopped

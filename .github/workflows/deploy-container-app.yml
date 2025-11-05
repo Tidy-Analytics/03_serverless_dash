@@ -1,0 +1,83 @@
+name: Deploy Heatmap Container App
+
+on:
+  push:
+    branches:
+      - main
+      - simple-bootstrap
+  workflow_dispatch:
+    inputs:
+      client_name:
+        description: 'Client name (4-character code)'
+        required: true
+        default: 'demo'
+
+env:
+  AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
+  AZURE_TENANT_ID: ${{ secrets.AZURE_TENANT_ID }}
+  AZURE_SUBSCRIPTION_ID: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: ${{ github.event.inputs.client_name || 'demo' }}
+
+    permissions:
+      id-token: write
+      contents: read
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Set client name
+      run: |
+        if [ "${{ github.event_name }}" == "workflow_dispatch" ]; then
+          echo "CLIENT_NAME=${{ github.event.inputs.client_name }}" >> $GITHUB_ENV
+        else
+          echo "CLIENT_NAME=demo" >> $GITHUB_ENV
+        fi
+
+    - name: Azure Login (OIDC)
+      uses: azure/login@v2
+      with:
+        client-id: ${{ secrets.AZURE_CLIENT_ID }}
+        tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+        subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+    - name: Install Azure Container Apps extension
+      run: |
+        az extension add --name containerapp --upgrade
+
+    - name: Set execute permissions
+      run: |
+        chmod +x ./scripts/container-provisioner.sh
+        chmod +x ./scripts/github-secrets-sync.sh
+
+    - name: Deploy Container App
+      env:
+        CLIENT_NAME: ${{ env.CLIENT_NAME }}
+        RESOURCE_GROUP_NAME: ${{ secrets.RESOURCE_GROUP_NAME }}
+        LOCATION: ${{ secrets.LOCATION }}
+        CUSTOM_DOMAIN: ${{ secrets.CUSTOM_DOMAIN }}
+        APP_OWNER: ${{ secrets.APP_OWNER }}
+        APP_OWNER_NAME: ${{ secrets.APP_OWNER_NAME }}
+        ORG_NAME: ${{ secrets.ORG_NAME }}
+        STORAGE_ACCOUNT: ${{ secrets.STORAGE_ACCOUNT }}
+        GROUP_ID: ${{ secrets.GROUP_ID }}
+        IN_CONTAINER: ${{ secrets.IN_CONTAINER }}
+        VAULT_NAME: ${{ secrets.VAULT_NAME }}
+        IDENTITY_NAME: ${{ secrets.IDENTITY_NAME }}
+        PROVISIONER_RESOURCE_GROUP: ${{ secrets.PROVISIONER_RESOURCE_GROUP }}
+        PROVISIONER_IDENTITY_NAME: ${{ secrets.PROVISIONER_IDENTITY_NAME }}
+        APP_REPO: ${{ secrets.APP_REPO }}
+        ADMIN_OBJ: ${{ secrets.ADMIN_OBJ }}
+        GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      run: |
+        echo "Deploying container app for client: $CLIENT_NAME"
+        ./scripts/container-provisioner.sh $CLIENT_NAME
+
+    - name: Output deployment info
+      run: |
+        echo "Deployment completed for client: $CLIENT_NAME"
+        echo "Check the Azure portal for Container Apps deployment status"

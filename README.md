@@ -1,15 +1,16 @@
 # 03_serverless_dash - Customer Analytics Dashboard
 
-A Quarto + Observable.js application that displays customer segment heatmap analysis, deployed as an Azure Static Web App with client-specific data from Azure Blob Storage.
+A containerized R Shiny + Plotly application that displays customer segment heatmap analysis, deployed as an Azure Container App with client-specific data from Azure Blob Storage.
 
 ## Overview
 
-This application creates interactive customer cohort heatmaps using Observable.js visualizations within a Quarto website. Each client deployment:
+This application creates interactive customer cohort heatmaps using R Shiny with Plotly visualizations. Each client deployment:
 
-- Runs under their own Azure resource group (`{CLIENT_NAME}-rg`)
+- Runs as a containerized R Shiny app on Azure Container Apps
 - Pulls customer data from their dedicated blob storage container (`{CLIENT_NAME}-in`)
 - Uses Microsoft authentication for secure access
-- Deploys via GitHub Actions to Azure Static Web Apps
+- Deploys via GitHub Actions with container registry integration
+- Provides server-side rendering for improved performance and security
 
 ## Prerequisites
 
@@ -20,54 +21,53 @@ This application creates interactive customer cohort heatmaps using Observable.j
 
 ## Setup Process
 
-### 1. Create Client Configuration
+### 1. Prerequisites Setup
 
-Copy the sample configuration and update for your client:
+Ensure you have completed the client provisioning from `00_clientinfra`:
+- Client configuration in Azure Key Vault
+- GitHub secrets and federated credentials configured
+- Blob storage container with client data
 
-```bash
-cp configs/sample.env configs/{CLIENT_NAME}.env
-```
+### 2. Quick Setup (Recommended)
 
-Update the following values in `configs/{CLIENT_NAME}.env`:
-- `CLIENT_NAME`: 4-character client code (e.g., "drby")
-- `APP_OWNER`: Client admin email address
-- `APP_OWNER_NAME`: Client admin full name
-- `ORG_NAME`: Client organization name
-- `TEMP_PW`: Temporary password for client admin
-- `CUSTOM_DOMAIN`: Client subdomain (e.g., "drby.tidyanalytics.com")
-
-Keep these values from the master provisioner:
-- `AZURE_CLIENT_ID`, `AZURE_TENANT_ID`, `AZURE_SUBSCRIPTION_ID`
-- `ADMIN_EMAIL`, `ADMIN_IP`, `ADMIN_OBJ`
-- `GH_TOKEN`
-
-### 2. Run Pre-Provisioning
-
-This step creates GitHub secrets and federated credentials:
+Run the complete setup script:
 
 ```bash
-./scripts/pre-provision-03_serverless_dash.sh {CLIENT_NAME}
+./scripts/setup-heatmap.sh {CLIENT_NAME}
 ```
 
-### 3. Run Main Provisioning
+This script will:
+1. Sync GitHub secrets from Azure Key Vault
+2. Set up federated credentials for GitHub Actions
+3. Create Azure Container Registry
+4. Build and deploy the container app
+5. Configure Microsoft authentication
+6. Store all keys in Key Vault with HM1_ prefix
 
-This step creates Azure resources and configures the Static Web App:
+### 3. Manual Setup (Step by Step)
 
+If you prefer to run individual steps:
+
+#### Step 3a: Sync GitHub Secrets
 ```bash
-./scripts/provision-03_serverless_dash.sh {CLIENT_NAME}
+./scripts/github-secrets-sync.sh {CLIENT_NAME}
 ```
 
-### 4. Deploy the Application
+#### Step 3b: Deploy Container App
+```bash
+./scripts/container-provisioner.sh {CLIENT_NAME}
+```
 
-Go to the GitHub repository and run the workflow:
+### 4. Deploy via GitHub Actions
 
-1. Navigate to Actions → "Azure Static Web Apps CI/CD"
+For future updates, use GitHub Actions:
+
+1. Navigate to Actions → "Deploy Heatmap Container App"
 2. Click "Run workflow"
-3. Select action: "deploy-app"
-4. Enter client handle: `{CLIENT_NAME}`
-5. Run the workflow
+3. Enter client handle: `{CLIENT_NAME}`
+4. Run the workflow
 
-**Note**: The deployment workflow automatically refreshes SAS tokens before building the app, so expired tokens are not an issue even if weeks or months have passed since the initial client setup.
+The workflow will rebuild the container and update the deployment automatically.
 
 ### 5. Upload Customer Data
 
@@ -92,41 +92,51 @@ The data should be in JSON format with the following structure:
 
 ## Architecture
 
+### Container-Based Deployment
+- **R Shiny Application**: Server-side rendering with Plotly visualizations
+- **Azure Container Apps**: Scalable container hosting with automatic scaling
+- **Azure Container Registry**: Private container image storage
+- **Docker**: Multi-stage builds with R dependencies
+
 ### Data Flow
-1. **Development**: Uses local `customer_data.json` file
-2. **Production**: Fetches data from client's blob storage at runtime
+1. **Development**: Uses local `customer_data.json` file via Docker volume
+2. **Production**: Server-side fetching from blob storage with SAS tokens
 3. **Fallback**: If blob storage fails, falls back to local dummy data
+4. **Security**: SAS tokens handled server-side, never exposed to client
 
 ### Runtime Configuration
-The application uses `runtime-config.js` to configure blob storage access:
-- Injected during GitHub Actions build process
-- Contains SAS token for secure blob access
-- Loaded by Observable.js data fetching code
+The application uses environment variables for configuration:
+- `STORAGE_ACCOUNT`: Azure storage account name
+- `IN_CONTAINER`: Blob storage container name
+- `SAS_TOKEN`: Secure access token for blob storage
+- `CLIENT_NAME` & `ORG_NAME`: Client branding
 
 ### Authentication
 - Uses Microsoft Azure AD authentication
-- Configured via `staticwebapp.config.json`
+- Container Apps integrated authentication
 - Client-specific app registration and permissions
+- Role-based access with custom app roles
 
 ## File Structure
 
 ```
 03_serverless_dash/
-├── configs/                    # Client configuration files
-│   ├── sample.env             # Template configuration
-│   └── {CLIENT_NAME}.env      # Client-specific config
-├── scripts/                   # Provisioning scripts
-│   ├── pre-provision-03_serverless_dash.sh
-│   ├── provision-03_serverless_dash.sh
-│   ├── update-sas-url.sh      # SAS token refresh (from 00_clientinfra)
-│   └── data-fetcher.js
-├── .github/workflows/         # GitHub Actions
-│   └── azure-static-web-apps.yml
-├── _quarto.yml               # Quarto configuration
-├── index.qmd                 # Landing page
-├── heatmap.qmd              # Main dashboard
+├── shiny-app/                 # R Shiny application
+│   ├── app.R                 # Main Shiny application
+│   ├── data_utils.R          # Data loading utilities
+│   ├── Dockerfile            # Container configuration
+│   └── www/                  # Static assets (CSS)
+│       └── style.css         # Custom styling with Averia Sans Libre
+├── scripts/                  # Provisioning scripts
+│   ├── setup-heatmap.sh      # Complete setup script
+│   ├── container-provisioner.sh # Container Apps deployment
+│   ├── github-secrets-sync.sh   # Secrets synchronization
+│   └── lean-provisioner.sh  # Legacy compatibility (delegates to container)
+├── .github/workflows/        # GitHub Actions
+│   └── deploy-container-app.yml # Container deployment workflow
+├── configs/                  # Client configuration files (optional)
 ├── customer_data.json       # Dummy data for development
-├── staticwebapp.config.json # Azure SWA configuration
+├── docker-compose.yml       # Local development setup
 └── README.md                # This file
 ```
 
@@ -157,11 +167,13 @@ The application uses `runtime-config.js` to configure blob storage access:
 - `{CLIENT_NAME}_BLOB_CONTAINER_NAME`: Container name for customer data
 
 ### Azure Resources Created
-- **Resource Group**: `{CLIENT_NAME}-rg`
-- **Static Web App**: `{CLIENT_NAME}-dashboard`
-- **Managed Identity**: `{CLIENT_NAME}-swa-identity`
+- **Resource Group**: `{CLIENT_NAME}-rg` (from 00_clientinfra)
+- **Container Registry**: `{CLIENT_NAME}registry`
+- **Container Apps Environment**: `{CLIENT_NAME}-containerenv`
+- **Container App**: `{CLIENT_NAME}-heatmap`
+- **App Registration**: `{CLIENT_NAME}-heatmap` (with HeatmapUser role)
 - **Storage Account**: `{CLIENT_NAME}storage` (from 00_clientinfra)
-- **Key Vault**: `{CLIENT_NAME}-kv` (from 00_clientinfra)
+- **Key Vault**: `{CLIENT_NAME}-kv` (with HM1_* secrets for this app)
 
 ## Troubleshooting
 
@@ -181,13 +193,40 @@ The application uses `runtime-config.js` to configure blob storage access:
 
 ## Development
 
+### Local Development with Docker
+
 To run locally for development:
 
 ```bash
-quarto preview
+# Build and run with Docker Compose
+docker-compose up --build
+
+# Or build and run manually
+docker build -t heatmap-app ./shiny-app
+docker run -p 3838:3838 -e CLIENT_NAME=demo heatmap-app
 ```
 
-The app will use the local `customer_data.json` file when no blob storage configuration is available.
+The app will be available at `http://localhost:3838` and use the local `customer_data.json` file.
+
+### Local Development with R
+
+If you have R installed locally:
+
+```bash
+cd shiny-app
+R -e "shiny::runApp('.', host='0.0.0.0', port=3838)"
+```
+
+### Testing with Real Data
+
+To test with real blob storage data, set environment variables:
+
+```bash
+export STORAGE_ACCOUNT="your-storage-account"
+export IN_CONTAINER="your-container"
+export SAS_TOKEN="your-sas-token"
+docker-compose up
+```
 
 ## Related Projects
 

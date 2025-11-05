@@ -5,8 +5,10 @@ format:
     code-fold: true
     theme: cosmo
     embed-resources: false
+    echo: false
   
 ---
+
 
 ```{=html}
 <style>
@@ -15,54 +17,58 @@ format:
 
 /* Apply Averia Sans Libre to all Observable elements */
 .observablehq {
-  font-family: 'Averia Sans Libre', cursive !important;
+  font-family: 'Averia Sans Libre', cursive;
 }
 
 /* Apply to the entire document */
 body, h1, h2, h3, h4, h5, h6, p {
-  font-family: 'Averia Sans Libre', cursive !important;
+  font-family: 'Averia Sans Libre', cursive;
 }
 
 /* Custom styling for the dropdown */
 .observablehq select {
-  font-size: 16px !important;
-  padding: 10px 15px !important;
-  border: 2px solid #e0e0e0 !important;
-  border-radius: 8px !important;
-  background-color: white !important;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
-  transition: all 0.3s ease !important;
-  min-width: 250px !important;
-  font-family: 'Averia Sans Libre', cursive !important;
+  font-size: 16px;
+  padding: 10px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  min-width: 250px;
+  font-family: 'Averia Sans Libre', cursive;
 }
 
 .observablehq select:hover {
-  border-color: #4a90e2 !important;
-  box-shadow: 0 4px 12px rgba(74, 144, 226, 0.2) !important;
+  border-color: #4a90e2;
+  box-shadow: 0 4px 12px rgba(74, 144, 226, 0.2);
 }
 
 .observablehq select:focus {
-  outline: none !important;
-  border-color: #4a90e2 !important;
-  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1) !important;
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
 }
 
 /* Larger font for labels */
 .observablehq label {
-  font-size: 18px !important;
-  font-weight: 600 !important;
-  color: #333 !important;
-  margin-bottom: 8px !important;
-  display: block !important;
-  font-family: 'Averia Sans Libre', cursive !important;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+  display: block;
+  font-family: 'Averia Sans Libre', cursive;
 }
 
 /* Heatmap container background */
 .observablehq figure {
-  background-color: #f5f2e8 !important;
-  padding: 20px !important;
-  border-radius: 12px !important;
-  margin: 20px 0 !important;
+  background-color: #f5f2e8;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.chart svg { 
+    font-size: 0.9em !important;
 }
 </style>
 ```
@@ -165,55 +171,65 @@ segmentSummary = ({
 
 ```{ojs}
 //| echo: false
-
-// Create the cohort heatmap visualization
+// Create the cohort heatmap visualization with larger size and reduced margins
 Plot.plot({
-  title: `${selectedSegment} Segment: Cohort Performance Over Time`,
-  //subtitle: "Cohorts ordered chronologically (Week 1 = earliest onboarded customers)",
-  width: 900,
-  height: 500,
-  marginLeft: 100,
-  marginBottom: 60,
-  style: {
-    backgroundColor: "#f5f2e8"
-  },
-  x: {
-    label: "Elapsed Week →",
-    domain: d3.range(1, 14),
-    tickFormat: d => `W${d}`,
-    padding: 0,
-    range: [0, 900 - 100] // Ensure full width usage
-  },
-  y: {
-    label: "↑ Customer Tenure Week (Cohort)",
-    domain: d3.range(1, 11), // Changed from .reverse() to show 1 at top
-    tickFormat: d => `Cohort ${d}`,
-    padding: 0,
-    range: [500 - 60, 0] // Ensure full height usage
-  },
-  color: {
-    type: "linear",
-    scheme: "Blues",
-    label: "Average Amount ($)",
-    legend: true
-  },
-  marks: [
-    Plot.rect(heatmapData, {
-      x: "elapsed_week",
-      y: "customer_tenure_week",
-      fill: "avg_amount",
-      title: d => `Cohort ${d.customer_tenure_week}, Week ${d.elapsed_week}\nAvg Amount: $${d.avg_amount?.toFixed(2)}\nObservations: ${d.count}`,
-      stroke: "none",
-      inset: 0
-    }),
-    Plot.text(heatmapData, {
-      x: "elapsed_week",
-      y: "customer_tenure_week",
-      text: d => d.avg_amount ? `$${d.avg_amount.toFixed(0)}` : "",
-      fill: "white",
-      fontSize: 10,
-      fontWeight: "bold"
-    })
-  ]
+  title: `${selectedSegment} Segment: Cohort Performance Over Time`,
+  width: 1200,
+  height: 800,
+  marginLeft: 60, // Increased margin to fit larger labels
+  marginRight: 50,
+  marginTop: 50,  // Increased margin for the title
+  marginBottom: 50, // Increased margin to fit larger labels
+
+  // --- ADD THESE OPTIONS ---
+  fontSize: 16,       // Sets the base font size for tick labels
+  titleFontSize: 24,  // Sets a larger size for the main plot title
+  // ------------------------
+
+  style: {
+    backgroundColor: "#f5f2e8",
+    fontFamily: "Averia Sans Libre" // Apply font family directly here
+  },
+ x: {
+  label: "Elapsed Week →",
+  labelFontSize: 20,
+  tickFontSize: 16, // Add this line for x-axis tick labels
+  domain: d3.range(1, 14),
+  tickFormat: d => `W${d}`,
+  padding: 0
+ },
+ y: {
+  label: "↑ Customer Tenure Week (Cohort)",
+  labelFontSize: 20,
+  tickFontSize: 16, // Add this line for y-axis tick labels
+  domain: d3.range(1, 11),
+  tickFormat: d => `Cohort ${d}`,
+  padding: 0
+ },
+  color: {
+    type: "linear",
+    scheme: "Reds",
+    label: "Average Amount ($)",
+    labelFontSize: 18, // Make the legend title larger
+    legend: true
+  },
+  marks: [
+    Plot.rect(heatmapData, {
+      x: "elapsed_week",
+      y: "customer_tenure_week",
+      fill: "avg_amount",
+      title: d => `Cohort ${d.customer_tenure_week}, Week ${d.elapsed_week}\nAvg Amount: $${d.avg_amount?.toFixed(2)}\nObservations: ${d.count}`,
+      stroke: "none",
+      inset: 0
+    }),
+    Plot.text(heatmapData, {
+      x: "elapsed_week",
+      y: "customer_tenure_week",
+      text: d => d.avg_amount ? `$${d.avg_amount.toFixed(0)}` : "",
+      fill: d => d.avg_amount > 50 ? "white" : "black", // Example conditional fill
+      fontSize: 14,
+      fontWeight: "bold"
+    })
+  ]
 })
 ```

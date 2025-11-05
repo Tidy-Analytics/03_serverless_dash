@@ -1,0 +1,87 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Averia+Sans+Libre:wght@300;400;700&display=swap');
+
+/* Apply Averia Sans Libre to all elements */
+body, h1, h2, h3, h4, h5, h6, p, .shiny-input-container label, .selectize-input {
+  font-family: 'Averia Sans Libre', cursive !important;
+}
+
+/* Set background color to light off-white */
+body {
+  background-color: #f5f2e8 !important;
+  color: #333;
+}
+
+/* Custom styling for the dropdown */
+.form-control, .selectize-input {
+  font-size: 16px;
+  padding: 10px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  min-width: 250px;
+  font-family: 'Averia Sans Libre', cursive !important;
+}
+
+.form-control:hover, .selectize-input:hover {
+  border-color: #4a90e2;
+  box-shadow: 0 4px 12px rgba(74, 144, 226, 0.2);
+}
+
+.form-control:focus, .selectize-input:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+/* Larger font for labels */
+.shiny-input-container label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+  display: block;
+  font-family: 'Averia Sans Libre', cursive !important;
+}
+
+/* Heatmap container background */
+.plot-container {
+  background-color: #f5f2e8;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+/* Title styling */
+h1, h2, h3 {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.main-title {
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Sidebar styling */
+.well {
+  background-color: rgba(255, 255, 255, 0.8);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: 'Averia Sans Libre', cursive !important;
+}
+
+/* Loading spinner and status */
+.loading-text {
+  font-style: italic;
+  color: #666;
+  margin: 10px 0;
+}
+
+/* Make plotly charts responsive */
+.js-plotly-plot {
+  width: 100% !important;
+}
